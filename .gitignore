@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+.env
+venv/
+.envrc
+data/
+data_augmented/
+mlruns/
+.experiments/
+.DS_Store

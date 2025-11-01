@@ -1,0 +1,7 @@
+model_display,augmented,accuracy,precision_macro,recall_macro,f1_macro,checkpoint
+mobilenet_v3,False,0.9051094890510949,0.8085182420195485,0.7454892207163304,0.753773537847932,experiments/mobilenet_v3_mobilenet_v3/best_model.pth
+resnet18,False,0.9452554744525548,0.91100863422292,0.8094262797526006,0.8326938291139241,experiments/resnet18_resnet18/best_model.pth
+efficientnet_b0,False,0.9416058394160584,0.9574700743021028,0.7894032316396649,0.8127563800446865,experiments/efficientnet_b0_efficientnet_b0/best_model.pth
+mobilenet_v3 (aug),True,0.9306569343065694,0.8473295383849695,0.8138719297277748,0.8264240962552711,experiments/mobilenet_v3_mobilenet_v3_aug/best_model.pth
+resnet18 (aug),True,0.9306569343065694,0.8898364262691028,0.8314300250709528,0.8507309173669468,experiments/resnet18_resnet18_aug/best_model.pth
+efficientnet_b0 (aug),True,0.9233576642335767,0.8638397294979068,0.7921762077272476,0.810747997257435,experiments/efficientnet_b0_efficientnet_b0_aug/best_model.pth

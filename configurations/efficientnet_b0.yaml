@@ -1,0 +1,14 @@
+experiment_name: "plant_pathology_efficientnet_b0"
+model: "efficientnet_b0"
+num_classes: 4
+
+train_csv: "data/splits/train.csv"
+val_csv: "data/splits/val.csv"
+img_dir_train: "data/images"
+img_dir_val: "data/images"
+
+batch_size: 32
+num_workers: 4
+epochs: 10
+learning_rate: 0.001
+optimizer: "adam"
